@@ -1,3 +1,7 @@
+this is the code
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <link rel="stylesheet" href="styles.css" />
 
 <!DOCTYPE html>
@@ -6,62 +10,66 @@
     <head>
         <meta charset="utf-8"> 
         
-        <title> For Test</title>
+        <title>Clover Revise</title>
         <link rel="icon" type="image/x-icon" href="images/logosoft.PNG">
         
 </head>
 
 <body>
 
+<style>
+    
+body {
+
+/* background img */
+
+    background-image: url(images/mainbgadjusted.PNG);
+    background-size: 100%, 80%;
+}
+
+
+
+</style>
+
 <!-- logo -->
 
     <center> <img src="images/logotextsoft.PNG" style="width: 150px; height: 150px; ;"> </center>
-
-<br><br>
     
-<table>
+<center> <table style="width: 125vh; height: 85vh; background-repeat: no-repeat; margin-left: auto; margin-right: auto; display: block;">
+<tr>
+<td style="text-align: center;">
 
-<tr style="background-image: url(images/homelace.PNG)">
-<td>
-wassuppp !!    
+
+<br><br><br><br><br>
+<!-- titel -->
+
+<p style="font-size: 60px; font-family: snell;"> Revise </p>
+
+<!-- desc -->
+<p style="font-size: 20px; font-family: cardoB; margin-left: 200; margin-right: 200; text-align: center;"> Over here you can find flashcards, chapter summaries, and exam questions to study from! </p>
+
+<!-- subjects -->
+<br>
+ <p style="font-size: 30px; font-family: eb08; text-align: center;"> 
+     Biology - 
+     <a href="chemistry.html" style="text-decoration: none; color: #6db46d;"> Chemistry </a> 
+     - Mathematics - 
+     <a href="physics.html" style="text-decoration: none; color: #6db46d;"> Physics </a> </p> 
+
 </td>
 </tr>
 
-</table>
-
-
-<!--
-
- <!-- container -->
-
-<div class="homelace">
-
-<!-- menu text ? -->
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-<h1 style="font-size: 80px; text-align: center;">
-Revise
-</h1>
-    
-
-
-<!-- blurb ig -->
-<h2 style="text-align:center; margin-left: 250px; margin-right: 250px;">
-Over here you can find chapter summaries, definitions, flashcards, and papers to study from!
-</h2>
-
-<!-- subjects -->
-<h3 style="text-align:center; margin-left: 200px; margin-right: 200px; font-size: 25px;">
-<br>
-Biology - Chemistry - Mathematics - Physics
-</h3>
-
-</div>
-    
--->
+</table> </center>
 
 
 </body>
 
-<footer> 
-i'm still working on this site, please be patient for updates :)
+<br>
+
+<footer style="text-align-last: center;"> 
+i'm still working on this site, please be patient for updates :) - M
 </footer>
+
+
+
+</html>
